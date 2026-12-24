@@ -52,7 +52,7 @@ nav.main{display:none}
 .kicker{display:inline-flex;align-items:center;gap:10px;color:var(--orange);font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
 html[lang="ar"] .kicker{letter-spacing:0;font-size:13.5px}
 .kicker::before{content:"";width:26px;height:2px;background:var(--orange);display:inline-block;flex:none}
-.overline{display:block;color:var(--slate);font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
+.overline{unicode-bidi:isolate;direction:ltr;display:block;color:var(--slate);font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
 .hero h1{font-size:clamp(36px,7.2vw,66px);margin-top:16px;letter-spacing:-.01em}
 html[lang="ar"] .hero h1{letter-spacing:0}
 .hero h1 .accent{color:var(--orange)}
@@ -112,7 +112,7 @@ html[lang="ar"] .lockup .ln{letter-spacing:0;font-size:13px;margin-top:4px}
 /* screenshots */
 .shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 22px 24px;scrollbar-width:none}
 .shots::-webkit-scrollbar{display:none}
-.shots figure{margin:0;flex:0 0 74%;scroll-snap-align:center}
+.shots figure{margin:0;flex:0 0 88%;scroll-snap-align:start}
 @media(min-width:920px){.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:36px;overflow:visible}.shots figure{flex:none}}
 .shots img{width:100%;border-radius:16px;border:1px solid var(--line);background:#fff}
 .shots figcaption{color:#7c8ba1;font-size:11.5px;margin-top:8px;text-align:center}
@@ -124,7 +124,7 @@ html[lang="ar"] .lockup .ln{letter-spacing:0;font-size:13px;margin-top:4px}
 .pcard .ln{font-weight:700;color:var(--orange);font-size:15px;margin-top:2px}
 .pcard .badge{align-self:flex-start;border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:11.5px;color:#7c8ba1;margin-top:10px;letter-spacing:.1em}
 html[lang="ar"] .pcard .badge{letter-spacing:0}
-.pcard .pw{margin-top:12px;color:#93a1b5;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.pcard .pw{unicode-bidi:isolate;direction:ltr;margin-top:12px;color:#93a1b5;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
 html[lang="ar"] .pcard .pw{letter-spacing:0;font-size:12px}
 /* panels */
 .panel{background:var(--navy);color:#fff;border-radius:22px;padding:30px 26px}
@@ -153,6 +153,8 @@ html[lang="ar"] .signoff .ln{letter-spacing:0;font-size:12.5px}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 html[lang="en"] .overline{display:none}
+.foot .cr{unicode-bidi:isolate;direction:ltr}
+.dept b{unicode-bidi:isolate}
 .shots img{max-width:360px;margin-inline:auto}
 </style>
 </head>
@@ -230,7 +232,7 @@ html[lang="en"] .overline{display:none}
   <div class="wrap">
     <span class="kicker" data-en="Departments" data-ar="الأقسام">الأقسام</span>
     <h2 class="sec-h" data-en="Six departments, one system" data-ar="ستة أقسام، منظومة واحدة">ستة أقسام، منظومة واحدة</h2>
-    <p class="sec-lead" data-en="Product engineering, artificial intelligence, analytics, coach development, content and community — the parts that make a sports product work." data-ar="تطوير المنتج، الذكاء الاصطناعي، التحليل، تطوير المدربين، المحتوى، والمجتمع — الأجزاء اللي بتخلي أي منتج رياضي يشتغل.">تطوير المنتج، الذكاء الاصطناعي، التحليل، تطوير المدربين، المحتوى، والمجتمع — الأجزاء اللي بتخلي أي منتج رياضي يشتغل.</p>
+    <p class="sec-lead" data-en="Product engineering, artificial intelligence, analytics, coach development, content and community — the parts that make a sports product work." data-ar="تطوير المنتج، الذكاء الاصطناعي، التحليل، تطوير المدربين، المحتوى، والمجتمع، الأجزاء اللي بتخلي أي منتج رياضي يشتغل.">تطوير المنتج، الذكاء الاصطناعي، التحليل، تطوير المدربين، المحتوى، والمجتمع، الأجزاء اللي بتخلي أي منتج رياضي يشتغل.</p>
     <div class="grid grid-3">
       <div class="dept"><b>MOVATIQ <i>Software</i></b><span data-en="Sports application development" data-ar="تطوير التطبيقات الرياضية">تطوير التطبيقات الرياضية</span></div>
       <div class="dept"><b>MOVATIQ <i>AI</i></b><span data-en="Sports artificial intelligence" data-ar="الذكاء الاصطناعي الرياضي">الذكاء الاصطناعي الرياضي</span></div>
@@ -286,7 +288,7 @@ html[lang="en"] .overline{display:none}
         </div>
       </div>
     </article>
-    <p class="note" data-en="Screenshots from a demo build of HOOPMOVA — the academy name and the data in them are placeholders." data-ar="الصور من نسخة تجريبية من HOOPMOVA — اسم الأكاديمية والبيانات اللي فيها وهمية.">الصور من نسخة تجريبية من HOOPMOVA — اسم الأكاديمية والبيانات اللي فيها وهمية.</p>
+    <p class="note" data-en="Screenshots from a demo build of HOOPMOVA — the academy name and the data in them are placeholders." data-ar="الصور من نسخة تجريبية من HOOPMOVA، واسم الأكاديمية والبيانات اللي فيها وهمية.">الصور من نسخة تجريبية من HOOPMOVA، واسم الأكاديمية والبيانات اللي فيها وهمية.</p>
 
     <div class="grid grid-3">
       <div class="pcard">
@@ -321,7 +323,7 @@ html[lang="en"] .overline{display:none}
     <div class="panel" style="margin-top:24px">
       <span class="soon-badge" data-en="COMING SOON" data-ar="قريبًا">قريبًا</span>
       <h3 style="margin-top:14px" data-en="Details and pricing will be announced before launch." data-ar="التفاصيل والأسعار هتعلن قبل الإطلاق.">التفاصيل والأسعار هتعلن قبل الإطلاق.</h3>
-      <p data-en="Subscription plans, what each one covers, and the price list will be published before HOOPMOVA goes live on Google Play. Until then, talk to us and we will take you through what is coming." data-ar="خطط الاشتراك، وكل خطة بتغطي إيه، وقائمة الأسعار — كل ده هينشر قبل ما HOOPMOVA ينزل على Google Play. لحد ساعتها كلّمنا وإحنا هنشرحلك اللي جاي.">خطط الاشتراك، وكل خطة بتغطي إيه، وقائمة الأسعار — كل ده هينشر قبل ما HOOPMOVA ينزل على Google Play. لحد ساعتها كلّمنا وإحنا هنشرحلك اللي جاي.</p>
+      <p data-en="Subscription plans, what each one covers, and the price list will be published before HOOPMOVA goes live on Google Play. Until then, talk to us and we will take you through what is coming." data-ar="خطط الاشتراك، وكل خطة بتغطي إيه، وقائمة الأسعار، كل ده هينشر قبل ما HOOPMOVA ينزل على Google Play. لحد ساعتها كلّمنا وإحنا هنشرحلك اللي جاي.">خطط الاشتراك، وكل خطة بتغطي إيه، وقائمة الأسعار، كل ده هينشر قبل ما HOOPMOVA ينزل على Google Play. لحد ساعتها كلّمنا وإحنا هنشرحلك اللي جاي.</p>
       <div class="foot">
         <a class="btn btn-primary" href="https://wa.me/201009824578" target="_blank" rel="noopener" data-en="Ask about subscriptions" data-ar="اسأل عن الاشتراكات">اسأل عن الاشتراكات</a>
       </div>
@@ -371,11 +373,11 @@ html[lang="en"] .overline{display:none}
     <div class="contact-lines">
       <a href="https://wa.me/201009824578" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.7 2 .8 2.4.7 2.9.6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.1-.4-.2Z"/></svg>
-        <span>+20 100 982 4578</span>
+        <span dir="ltr">+20 100 982 4578</span>
       </a>
       <a href="mailto:c.mohamedatef19@gmail.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
-        <span>c.mohamedatef19@gmail.com</span>
+        <span dir="ltr">c.mohamedatef19@gmail.com</span>
       </a>
     </div>
     <div class="signoff">
@@ -390,7 +392,7 @@ html[lang="en"] .overline{display:none}
 
 <footer class="foot">
   <div class="wrap">
-    <span>© 2026 MOVATIQ</span>
+    <span class="cr">© 2026 MOVATIQ</span>
     <span class="cred" data-en="Typeface: Changa from Google Fonts, used under the SIL Open Font License 1.1." data-ar="الخط: Changa من Google Fonts، مستخدم تحت رخصة SIL Open Font License 1.1.">الخط: Changa من Google Fonts، مستخدم تحت رخصة SIL Open Font License 1.1.</span>
     <a href="#top" data-en="Back to top" data-ar="فوق">فوق</a>
   </div>
@@ -417,6 +419,7 @@ html[lang="en"] .overline{display:none}
     try{localStorage.setItem('movatiq-lang',lang);}catch(e){}
   }
   btn.addEventListener('click',function(){apply(root.getAttribute('lang')==='ar'?'en':'ar');});
+  var mn=document.querySelector('.mnav'); if(mn){mn.scrollLeft=0;}
   var saved=null; try{saved=localStorage.getItem('movatiq-lang');}catch(e){}
   apply(saved==='en'?'en':'ar');
 })();
